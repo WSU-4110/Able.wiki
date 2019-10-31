@@ -1,0 +1,1 @@
+Sprint #2 was designed to be back-end focused, with features being based around the completion of the database. In our sprint meetings we had decided on the basic design of the database, but it became difficult to assign tasks to members of our team as most features would require slight changes to the database, which made merging difficult. 
