@@ -1,7 +1,7 @@
 ## SQLAlchemy Docs on how to Query the Database:
 https://docs.sqlalchemy.org/en/13/orm/tutorial.html
 
-## More SQLAlchemy Querying Docs:
+## More SQLAlchemy Querying Docs (Most relevant):
 https://flask-sqlalchemy.palletsprojects.com/en/2.x/queries/#querying-records
 
 ## SQLAlchemy Guide:
